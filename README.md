@@ -1,118 +1,212 @@
-<!-- Replace every YOUR_USERNAME with your GitHub username -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hi%2C%20I'm%20Your%20Name&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Open%20Source%20Enthusiast&descAlignY=60&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=300&color=0:050014,50:160038,100:3B0764&text=KAVIYARASAN&fontColor=E9D5FF&fontSize=65&fontAlignY=45&desc=PYTHON%20%2F%20DJANGO%20DEVELOPER&descAlignY=65&descSize=18&animation=fadeIn" width="100%"/>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Building+cool+things+with+code;Learning+something+new+every+day;Open+to+collaboration" alt="Typing SVG" />
+<br>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=600&lines=Building+Ideas+Into+Reality;Python+%7C+Django+Developer;Backend+Development+Enthusiast;Always+Learning.+Always+Building." />
+
+<br><br>
+
+<a href="https://github.com/Kaviyarasan-trader">
+<img src="https://img.shields.io/badge/GitHub-Kaviyarasan--trader-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=blueviolet&style=flat-square)
-![Followers](https://img.shields.io/github/followers/YOUR_USERNAME?style=flat-square&color=blue)
-![Stars](https://img.shields.io/github/stars/YOUR_USERNAME?style=flat-square&color=yellow)
+<a href="mailto:your-email@example.com">
+<img src="https://img.shields.io/badge/Contact-Me-A855F7?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
 </div>
 
 ---
-
-## 👨‍💻 About Me
-
-- 🔭 Currently working on **Project Name**
-- 🌱 Currently learning **Rust / Cloud / AI**
-- 👯 Looking to collaborate on **open source projects**
-- 💬 Ask me about **JavaScript, Python, React**
-- 📫 Reach me at **you@email.com**
-- ⚡ Fun fact: **I debug with coffee ☕**
-
----
-
-## 🛠️ Tech Stack
 
 <div align="center">
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+## ✦ ABOUT ME ✦
+
+</div>
+
+<table>
+<tr>
+<td width="60%">
+
+### Hello, I'm Kaviyarasan 👋
+
+I'm a **Python & Django Developer** passionate about building practical web applications and exploring backend technologies.
+
+🎓 BCA Graduate — 2025  
+💻 Focused on Python & Django  
+🚀 Building real-world applications  
+🧠 Interested in backend architecture  
+✨ Learning something new every day  
+
+</td>
+
+<td width="40%" align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Kaviyarasan-trader&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0D0221&title_color=C084FC&icon_color=A855F7&text_color=E9D5FF" width="100%"/>
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+## ✦ TECH STACK ✦
+
+<img src="https://skillicons.dev/icons?i=python,django,html,css,js,mysql,sqlite,git,github,vscode&theme=dark" />
+
+<br><br>
+
+<img src="https://img.shields.io/badge/Python-0D0221?style=for-the-badge&logo=python&logoColor=C084FC"/>
+<img src="https://img.shields.io/badge/Django-0D0221?style=for-the-badge&logo=django&logoColor=C084FC"/>
+<img src="https://img.shields.io/badge/SQL-0D0221?style=for-the-badge&logo=mysql&logoColor=C084FC"/>
+<img src="https://img.shields.io/badge/Git-0D0221?style=for-the-badge&logo=git&logoColor=C084FC"/>
 
 </div>
 
 ---
 
-## 📊 GitHub Stats
+<div align="center">
+
+## ✦ FEATURED PROJECTS ✦
+
+</div>
+
+<table>
+<tr>
+<td width="50%">
+
+<h3 align="center">🌦️ Weather Application</h3>
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+Real-time weather application with city search, current weather information and interactive weather visualization.
 
-<br/>
+<br><br>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
+<img src="https://img.shields.io/badge/Python-Django-8B5CF6?style=flat-square"/>
+
+<br><br>
+
+<a href="https://github.com/Kaviyarasan-trader">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+</td>
+
+<td width="50%">
+
+<h3 align="center">🛒 E-Commerce Platform</h3>
+
+<div align="center">
+
+A full-stack shopping platform with product management, user authentication and online shopping features.
+
+<br><br>
+
+<img src="https://img.shields.io/badge/Django-Python-8B5CF6?style=flat-square"/>
+
+<br><br>
+
+<a href="https://github.com/Kaviyarasan-trader">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+<h3 align="center">🤖 Auto PR Reviewer</h3>
+
+<div align="center">
+
+An AI-powered GitHub pull request reviewer designed to analyze code and provide review suggestions.
+
+<br><br>
+
+<img src="https://img.shields.io/badge/Python-AI-8B5CF6?style=flat-square"/>
+
+<br><br>
+
+<a href="https://github.com/Kaviyarasan-trader">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+</td>
+
+<td width="50%">
+
+<h3 align="center">⚡ More Projects</h3>
+
+<div align="center">
+
+Exploring new technologies and building projects that solve real-world problems.
+
+<br><br>
+
+<img src="https://img.shields.io/badge/Always-Building-8B5CF6?style=flat-square"/>
+
+<br><br>
+
+<a href="https://github.com/Kaviyarasan-trader?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_ALL-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+## ✦ GITHUB ACTIVITY ✦
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kaviyarasan-trader&layout=compact&theme=midnight-purple&hide_border=true&bg_color=0D0221&title_color=C084FC&text_color=E9D5FF" width="40%"/>
+
+<br><br>
+
+<img src="https://streak-stats.demolab.com?user=Kaviyarasan-trader&theme=midnight-purple&hide_border=true&background=0D0221&ring=C084FC&fire=A855F7&currStreakLabel=C084FC" width="70%"/>
+
+<br><br>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Kaviyarasan-trader&bg_color=0D0221&color=C084FC&line=9333EA&point=E9D5FF&area=true&hide_border=true" width="100%"/>
 
 </div>
 
 ---
 
-## 🏆 Trophies
-
 <div align="center">
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=tokyonight&no-frame=true&row=1&column=7)](https://github.com/ryo-ma/github-profile-trophy)
+## ✦ CONNECT WITH ME ✦
+
+<a href="https://github.com/Kaviyarasan-trader">
+<img src="https://img.shields.io/badge/GitHub-0D0221?style=for-the-badge&logo=github&logoColor=C084FC"/>
+</a>
+
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LinkedIn-0D0221?style=for-the-badge&logo=linkedin&logoColor=C084FC"/>
+</a>
+
+<br><br>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:3B0764,50:160038,100:050014&section=footer"/>
+
+### ✨ Code. Create. Contribute. ✨
+
+<sub>Building my future, one commit at a time.</sub>
 
 </div>
-
----
-
-## 📌 Featured Projects
-
-| Project | Description | Tech |
-|---|---|---|
-| [**Project One**](https://github.com/YOUR_USERNAME/project-one) | Short description of what it does | `React` `Node.js` |
-| [**Project Two**](https://github.com/YOUR_USERNAME/project-two) | Short description of what it does | `Python` `Flask` |
-| [**Project Three**](https://github.com/YOUR_USERNAME/project-three) | Short description of what it does | `TypeScript` `Next.js` |
-
-Or use pinned repo cards:
-
-<div align="center">
-
-[![Repo 1](https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=REPO_NAME&theme=tokyonight&hide_border=true)](https://github.com/YOUR_USERNAME/REPO_NAME)
-[![Repo 2](https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=REPO_NAME_2&theme=tokyonight&hide_border=true)](https://github.com/YOUR_USERNAME/REPO_NAME_2)
-
-</div>
-
----
-
-## 📈 Activity Graph
-
-<div align="center">
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true)](https://github.com/Ashutosh00710/github-readme-activity-graph)
-
-</div>
-
----
-
-## 🤝 Connect With Me
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_USERNAME)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/YOUR_USERNAME)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white)](https://yourwebsite.com)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:you@email.com)
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=100&section=footer" width="100%"/>
